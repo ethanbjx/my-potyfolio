@@ -34,14 +34,13 @@ a
 
 .btn1
 {
+    display: inline-flex;
+    flex-shrink: 0;
     align-items: center;
     min-height: 40px;
-    padding-left: 24px;
-    padding-right: 24px;
-    padding-top: 12px;
-    padding-bottom: 12px;
+    padding: 12px 24px 12px 24px;
     border-radius: 4px;
-    font-size: 15px;
+    font-size: 17px;
     color: white; 
     background: solid; 
     background-color: rgb(0, 0, 224);
@@ -52,11 +51,16 @@ a
     background-color: rgb(0, 78, 224);
 }
 
+.btn2
+{
+
+}
+
 .about
 {
     display: flex;
     gap: 24px;
-    padding-left: 10%;
+    align-items: center;
 }
 
 .about p
