@@ -51,3 +51,15 @@ a
 {
     background-color: rgb(0, 78, 224);
 }
+
+.about
+{
+    display: flex;
+    gap: 24px;
+    padding-left: 10%;
+}
+
+.about p
+{
+    margin-right:50%;
+}
