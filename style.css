@@ -17,8 +17,8 @@ a
 
 .top
 {
-    padding-top:4%;
     font-size: 17px;
+    margin-left: auto;
 }
 
 .top:hover
@@ -65,5 +65,5 @@ a
 
 .about p
 {
-    max-width:50%;
+    max-width:40%;
 }
