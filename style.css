@@ -82,3 +82,9 @@ a
 {
     max-width:60%;
 }
+
+.label {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #666;
+}
