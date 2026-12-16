@@ -1,1 +1,2 @@
-# my-potyfolio
+# my-portfolio
+this is my potfolio website
