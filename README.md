@@ -1,2 +1,2 @@
 # my-portfolio
-this is my potfolio website
+This is my potolio website made using html and css
