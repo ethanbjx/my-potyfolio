@@ -1,4 +1,4 @@
-h1,a
+h1,h2,p,a
 {
     font-family: 'Times New Roman', Times, serif;
 }
@@ -87,4 +87,9 @@ a
     font-size: 14px;
     letter-spacing: 3px;
     color: #666;
+}
+
+.work a:hover
+{
+    color: rgb(0, 0, 224);
 }
