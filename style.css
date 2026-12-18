@@ -71,6 +71,27 @@ a
     color: rgb(0, 0, 224);
 }
 
+.btn3
+{
+    display: inline-block;
+    width: fit-content;
+    align-self: flex-start;
+    text-align: center;
+    align-content: center;
+    min-height: 40px;
+    padding: 10px 24px 10px 24px;
+    border-radius: 4px;
+    font-size: 20px;
+    color: rgb(0, 0, 0); 
+    background: solid; 
+    background-color: rgb(255, 255, 255);
+}
+
+.btn3:hover
+{
+    background-color: #c4c4c4;
+}
+
 .about
 {
     display: flex;
